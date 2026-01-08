@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<Advertisements>
+	<Ad>
+		<ImageUrl>~\Image\trip1.jpg</ImageUrl>
+		<NavigateUrl>https://www.invinciblengo.org</NavigateUrl>
+		<Impression>2</Impression>
+		<Keywords>booking,trip</Keywords>
+		<alternateText></alternateText>
+	</Ad>
+	<Ad> 
+		<ImageUrl>~\Image\trip5.jpg</ImageUrl>
+		<NavigateUrl>https://www.invinciblengo.org</NavigateUrl>
+		<Impression>2</Impression>
+		<Keywords>booking,trip</Keywords>
+		<alternateText></alternateText>
+	</Ad>
+</Advertisements>
